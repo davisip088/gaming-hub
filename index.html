@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a10">
+<title>GAMING HUB — Svět her na jednom místě</title>
+<meta name="description" content="GAMING HUB – herní novinky, recenze, návody a zajímavosti ze světa gamingu.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root{
+ --bg:#090a10;--panel:#11131d;--panel2:#171a26;
+ --text:#f4f5fb;--muted:#9297aa;--purple:#8b5cf6;
+ --blue:#398bff;--line:rgba(255,255,255,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.container{width:min(1200px,92%);margin:auto}
+header{height:76px;border-bottom:1px solid var(--line);background:rgba(9,10,16,.94);position:sticky;top:0;z-index:20;backdrop-filter:blur(16px)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px}
+.logo span{color:var(--purple)}
+.navlinks{display:flex;gap:27px;color:#b6b9c8;font-size:13px;font-weight:600}
+.navlinks a:hover{color:white}
+.navright{display:flex;gap:10px;align-items:center}
+.search{width:190px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:10px 12px;color:white;outline:none}
+.search:focus{border-color:var(--purple)}
+.menu{display:none;background:var(--panel);border:1px solid var(--line);color:white;padding:9px 12px;border-radius:8px}
+.hero{padding:65px 0 42px}
+.hero-grid{display:grid;grid-template-columns:1.45fr .8fr;gap:20px}
+.hero-main{min-height:390px;border-radius:17px;overflow:hidden;position:relative;background:linear-gradient(0deg,rgba(0,0,0,.93),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1300') center/cover}
+.hero-content{position:absolute;bottom:0;padding:35px;max-width:680px}
+.tag{display:inline-block;background:rgba(139,92,246,.2);color:#c7adff;border:1px solid rgba(139,92,246,.35);padding:5px 10px;border-radius:5px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,53px);line-height:1.08;letter-spacing:-2px;margin:17px 0}
+.hero p{color:#d1d2dc;font-size:14px;max-width:540px}
+.meta{color:#a7a9b8;font-size:11px;margin-top:16px}
+.side-stories{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.side-story{position:relative;border-radius:14px;overflow:hidden;min-height:185px;background-position:center;background-size:cover}
+.side-story:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent)}
+.side-story div{position:absolute;z-index:1;bottom:17px;left:18px;right:15px}
+.side-story h3{font-size:17px;line-height:1.3;margin-top:8px}
+.section{padding:28px 0 45px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.section-head h2{font-size:24px;letter-spacing:-.7px}
+.section-head p{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.5)}
+.card img{width:100%;height:185px;object-fit:cover;display:block}
+.card-body{padding:18px}
+.card h3{font-size:17px;line-height:1.4;margin:10px 0}
+.card p{font-size:12px;color:var(--muted);line-height:1.7}
+.card .meta{margin-top:13px}
+.category{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#b69aff;font-weight:800}
+.games{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.game{height:175px;border-radius:12px;overflow:hidden;position:relative;background-size:cover;background-position:center;border:1px solid var(--line);transition:.25s}
+.game:hover{transform:translateY(-4px)}
+.game:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent 80%)}
+.game strong{position:absolute;z-index:1;bottom:14px;left:15px;font-size:16px}
+.game small{display:block;color:#bbb;font-size:10px;font-weight:500}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filter{border:1px solid var(--line);background:var(--panel);color:#bfc2d0;padding:8px 14px;border-radius:7px;cursor:pointer;font-size:11px}
+.filter.active,.filter:hover{background:rgba(139,92,246,.16);border-color:var(--purple);color:white}
+.news-card{display:none}
+.news-card.show{display:block}
+.newsletter{margin:20px 0 65px;background:linear-gradient(110deg,#17132a,#111b31);border:1px solid rgba(139,92,246,.2);border-radius:16px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.newsletter h2{font-size:24px;margin-bottom:6px}
+.newsletter p{font-size:12px;color:var(--muted)}
+.newsletter a{background:var(--purple);padding:12px 18px;border-radius:8px;font-size:12px;font-weight:800;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted);font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.empty{display:none;color:var(--muted);padding:25px 0}
+@media(max-width:850px){
+ .navlinks{display:none}.menu{display:block}.search{width:140px}
+ .hero-grid{grid-template-columns:1fr}.side-stories{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+ .cards{grid-template-columns:repeat(2,1fr)}.games{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+ header{height:65px}.logo{font-size:19px}.search{width:115px;padding:8px;font-size:11px}
+ .hero{padding-top:30px}.hero-main{min-height:360px}.hero-content{padding:22px}
+ .side-stories{grid-template-columns:1fr}.side-story{min-height:160px}
+ .cards{grid-template-columns:1fr}.card img{height:205px}
+ .newsletter{display:block;padding:25px}.newsletter a{display:inline-block;margin-top:17px}
+ .section-head h2{font-size:21px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="logo" href="#">GAMING<span>HUB</span></a>
+  <nav class="navlinks">
+   <a href="#novinky">Novinky</a>
+   <a href="#hry">Hry</a>
+   <a href="#recenze">Recenze</a>
+   <a href="#navody">Návody</a>
+  </nav>
+  <div class="navright">
+   <input class="search" id="search" placeholder="Hledat články...">
+   <button class="menu" onclick="document.querySelector('.navlinks').style.display=document.querySelector('.navlinks').style.display==='flex'?'none':'flex'">☰</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero container">
+ <div class="hero-grid">
+  <a class="hero-main" href="#novinky">
+   <div class="hero-content">
+    <span class="tag">Hlavní téma</span>
+    <h1>Vítej ve světě gamingu.</h1>
+    <p>Novinky, herní zajímavosti, návody a všechno, co potřebuješ vědět ze světa videoher.</p>
+    <div class="meta">GAMING HUB &nbsp; • &nbsp; Herní magazín</div>
+   </div>
+  </a>
+  <div class="side-stories">
+   <a class="side-story" style="background-image:url('https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=700')" href="#hry">
+    <div><span class="tag">Herní svět</span><h3>Objev hry, které stojí za pozornost</h3></div>
+   </a>
+   <a class="side-story" style="background-image:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700')" href="#navody">
+    <div><span class="tag">Tipy a triky</span><h3>Zlepši své herní dovednosti</h3></div>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="section container" id="novinky">
+ <div class="section-head">
+  <div><h2>Nejnovější články</h2><p>Všechno důležité ze světa videoher</p></div>
+  <span class="tag">MAGAZÍN</span>
+ </div>
+ <div class="filters">
+  <button class="filter active" data-filter="all">Vše</button>
+  <button class="filter" data-filter="gta">GTA</button>
+  <button class="filter" data-filter="minecraft">Minecraft</button>
+  <button class="filter" data-filter="fortnite">Fortnite</button>
+  <button class="filter" data-filter="ostatni">Ostatní</button>
+ </div>
+ <div class="cards" id="articles">
+  <article class="card news-card show" data-category="gta">
+   <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700" alt="Herní prostředí">
+   <div class="card-body"><span class="category">GTA</span><h3>GTA: Vše, co by měl vědět každý fanoušek</h3><p>Připravujeme přehled zajímavostí, tipů a novinek ze světa Grand Theft Auto.</p><div class="meta">GAMING HUB · Herní přehled</div></div>
+  </article>
+  <article class="card news-card show" data-category="minecraft">
+   <img src="https://images.unsplash.com/photo-1607513746994-51f730a44832?w=700" alt="Kostičkovaný herní svět">
+   <div class="card-body"><span class="category">MINECRAFT</span><h3>Objevuj svět Minecraftu</h3><p>Tipy na stavění, dobrodružství, zajímavé světy a užitečné herní rady.</p><div class="meta">GAMING HUB · Herní přehled</div></div>
+  </article>
+  <article class="card news-card show" data-category="fortnite">
+   <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=700" alt="Herní počítač">
+   <div class="card-body"><span class="category">FORTNITE</span><h3>Fortnite: Tipy pro každého hráče</h3><p>Praktické rady, herní režimy a zajímavosti z populární battle royale hry.</p><div class="meta">GAMING HUB · Herní přehled</div></div>
+  </article>
+  <article class="card news-card show" data-category="ostatni">
+   <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=700" alt="Herní ovladač">
+   <div class="card-body"><span class="category">HARDWARE</span><h3>Jak si vylepšit herní setup</h3><p>Inspirace pro pohodlnější a přehlednější herní místo.</p><div class="meta">GAMING HUB · Hardware</div></div>
+  </article>
+  <article class="card news-card show" data-category="ostatni">
+   <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?w=700" alt="Herní konzole">
+   <div class="card-body"><span class="category">PLAYSTATION</span><h3>Svět konzolového hraní</h3><p>Herní konzole, zajímavé funkce a tipy pro hráče.</p><div class="meta">GAMING HUB · Konzole</div></div>
+  </article>
+  <article class="card news-card show" data-category="ostatni">
+   <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700" alt="Esport">
+   <div class="card-body"><span class="category">ESPORT</span><h3>Esport a soutěžní hraní</h3><p>Poznej svět turnajů, týmů a soutěžního gamingu.</p><div class="meta">GAMING HUB · Esport</div></div>
+  </article>
+ </div>
+ <p class="empty" id="empty">Žádné články nenalezeny.</p>
+</section>
+
+<section class="section container" id="hry">
+ <div class="section-head"><div><h2>Herní kategorie</h2><p>Vyber si svůj oblíbený svět</p></div></div>
+ <div class="games">
+  <a class="game" href="#novinky" style="background-image:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500')"><strong>GTA<small>Grand Theft Auto</small></strong></a>
+  <a class="game" href="#novinky" style="background-image:url('https://images.unsplash.com/photo-1607513746994-51f730a44832?w=500')"><strong>Minecraft<small>Stavění a dobrodružství</small></strong></a>
+  <a class="game" href="#novinky" style="background-image:url('https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=500')"><strong>Fortnite<small>Battle Royale</small></strong></a>
+  <a class="game" href="#novinky" style="background-image:url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=500')"><strong>Ostatní hry<small>Další herní světy</small></strong></a>
+ </div>
+</section>
+
+<section class="section container" id="recenze">
+ <div class="section-head"><div><h2>Recenze a hodnocení</h2><p>Pomáháme objevovat zajímavé hry</p></div></div>
+ <div class="newsletter">
+  <div><h2>Najdi svou další oblíbenou hru.</h2><p>Recenze, přehledy a herní doporučení na jednom místě.</p></div>
+  <a href="#hry">Prozkoumat hry →</a>
+ </div>
+</section>
+
+<section class="section container" id="navody">
+ <div class="section-head"><div><h2>Tipy a návody</h2><p>Užitečné informace pro hráče</p></div></div>
+ <div class="cards">
+  <div class="card"><div class="card-body"><span class="category">NÁVODY</span><h3>Herní průvodci</h3><p>Postupně zde najdeš návody a vysvětlení herních funkcí.</p></div></div>
+  <div class="card"><div class="card-body"><span class="category">TIPY</span><h3>Tipy pro začátečníky</h3><p>Jednoduché rady, které ti pomohou lépe poznat oblíbené hry.</p></div></div>
+  <div class="card"><div class="card-body"><span class="category">SETUP</span><h3>Herní vybavení</h3><p>Inspirace pro počítače, konzole a herní příslušenství.</p></div></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-inner">
+  <div><a class="logo" href="#">GAMING<span>HUB</span></a><p>Herní svět na jednom místě.</p></div>
+  <div>© 2026 GAMING HUB · Neoficiální herní magazín</div>
+ </div>
+</footer>
+
+<script>
+const filters=document.querySelectorAll('.filter');
+const articles=document.querySelectorAll('.news-card');
+const search=document.getElementById('search');
+let category='all';
+
+function update(){
+ let term=search.value.toLowerCase();
+ let count=0;
+ articles.forEach(article=>{
+  let matchesCategory=category==='all'||article.dataset.category===category;
+  let matchesSearch=article.innerText.toLowerCase().includes(term);
+  let visible=matchesCategory&&matchesSearch;
+  article.classList.toggle('show',visible);
+  if(visible)count++;
+ });
+ document.getElementById('empty').style.display=count?'none':'block';
+}
+filters.forEach(btn=>{
+ btn.addEventListener('click',()=>{
+  filters.forEach(x=>x.classList.remove('active'));
+  btn.classList.add('active');
+  category=btn.dataset.filter;
+  update();
+ });
+});
+search.addEventListener('input',update);
+</script>
+</body>
+</html>
