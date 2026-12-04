@@ -1,0 +1,13 @@
+
+{
+  "name": "GAMING HUB",
+  "short_name": "Gaming Hub",
+  "description": "Objevuj svět videoher.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090914",
+  "theme_color": "#090914",
+  "icons": []
+}
