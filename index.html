@@ -3,166 +3,165 @@
 <html lang="cs">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090914">
-<meta name="description" content="GAMING HUB – objevuj hry, novinky a herní doporučení.">
-<title>GAMING HUB – Svět her</title>
+<meta name="description" content="GAMING HUB – objevuj hry, vytvářej seznamy a vyzkoušej Premium.">
+<title>GAMING HUB 2.0</title>
 <style>
-:root{--bg:#090914;--panel:#121222;--panel2:#19192d;--purple:#8b5cf6;--blue:#3985ff;--text:#f4f3ff;--muted:#a3a2b8;--line:#292940}
+:root{--bg:#090914;--panel:#131322;--panel2:#1b1b2e;--line:#2c2b43;--text:#f7f5ff;--muted:#a6a3bd;--purple:#9565ff;--blue:#438dff;--pink:#ed70cb}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 50% -20%,#29204d 0,transparent 45%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
-button,input{font:inherit}
-button{cursor:pointer}
-header{height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#090914eF;position:sticky;top:0;z-index:10;backdrop-filter:blur(15px)}
-.logo{font-size:23px;font-weight:900;letter-spacing:1px}.logo span{color:#a78bfa}
-nav{display:flex;gap:25px}nav a{color:#c8c6dc;text-decoration:none;font-size:14px}nav a:hover{color:white}
-.header-right{display:flex;align-items:center;gap:12px}
-.pill{border:1px solid #55418b;background:#241b3d;color:#d9c8ff;border-radius:30px;padding:9px 15px;font-size:12px}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#302052 0,transparent 43%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0a0915ed;backdrop-filter:blur(16px);z-index:10}
+.logo{font-size:23px;font-weight:950;letter-spacing:1px}.logo span{color:#a98aff}
+nav{display:flex;gap:22px}nav a{color:#c6c2d8;text-decoration:none;font-size:13px}nav a:hover{color:white}
 main{max-width:1450px;margin:auto;padding:0 5%}
-.hero{margin:32px 0 42px;min-height:380px;border:1px solid #383052;border-radius:25px;overflow:hidden;position:relative;display:flex;align-items:center;background:linear-gradient(90deg,#100e20 0%,#100e20ed 36%,#100e2070 70%,#100e2040),url('https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg') center/cover}
-.hero-content{padding:55px;max-width:650px;position:relative}
-.eyebrow{color:#b69aff;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}
-.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.04;margin:17px 0}
-.hero p{color:#c3c0d5;line-height:1.7;max-width:500px}
-.primary{border:0;border-radius:10px;padding:14px 22px;background:linear-gradient(110deg,var(--purple),var(--blue));color:white;font-weight:800;box-shadow:0 8px 30px #6d4ad544}
-.secondary{border:1px solid #55516d;border-radius:10px;padding:13px 20px;background:#ffffff0b;color:white;font-weight:700}
-.hero-actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
-.stats{display:flex;gap:30px;margin-top:28px;color:var(--muted);font-size:13px}.stats strong{color:white;font-size:18px;display:block;margin-bottom:3px}
-.section{margin:48px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}
-.section h2{font-size:25px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px}
-.featured-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
-.feature-card{min-height:220px;border-radius:18px;border:1px solid var(--line);overflow:hidden;position:relative;background:linear-gradient(120deg,#252044,#10101e);display:flex;align-items:end}
-.feature-card img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.38}
-.feature-card div{position:relative;padding:25px}.feature-card h3{font-size:24px;margin:0 0 8px}.feature-card p{color:#d0cde0;font-size:13px;margin:0}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
-.search{flex:1;min-width:220px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:14px 16px;color:white;outline:none}
+.hero{margin:28px 0 42px;min-height:390px;border:1px solid #45365e;border-radius:24px;overflow:hidden;position:relative;display:flex;align-items:center;background:linear-gradient(90deg,#100d20 0%,#100d20ee 38%,#100d2070 100%),url('https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg') center/cover}
+.hero-content{padding:45px;max-width:680px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#bba2ff;font-weight:800}
+.hero h1{font-size:clamp(38px,5vw,65px);line-height:1.04;margin:17px 0}
+.hero p{color:#c7c3d8;line-height:1.7;max-width:520px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.primary,.secondary{padding:13px 20px;border-radius:10px;font-weight:800}
+.primary{border:0;background:linear-gradient(110deg,var(--purple),var(--blue));color:white;box-shadow:0 8px 25px #7048d544}
+.secondary{background:#ffffff0b;border:1px solid #5b5573;color:white}
+.stats{display:flex;gap:30px;margin-top:27px;color:var(--muted);font-size:12px}
+.stats strong{display:block;color:white;font-size:19px;margin-bottom:4px}
+.section{margin:48px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}
+h2{font-size:25px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px}
+.feature-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:17px}
+.feature{height:225px;border:1px solid var(--line);border-radius:17px;overflow:hidden;position:relative;background:linear-gradient(120deg,#30234c,#14284a);display:flex;align-items:end}
+.feature img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.38}
+.feature div{position:relative;padding:23px}.feature h3{font-size:24px;margin:8px 0}.feature p{font-size:13px;color:#ddd}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.search{flex:1;min-width:190px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px;color:white;outline:none}
 .search:focus{border-color:var(--purple)}
-.filter{background:var(--panel);color:#ddd;border:1px solid var(--line);border-radius:10px;padding:12px 15px}
+select{background:var(--panel);border:1px solid var(--line);border-radius:10px;color:white;padding:12px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 22px}
-.chip{border:1px solid var(--line);background:#121222;color:#b9b6cb;border-radius:30px;padding:9px 15px;font-size:12px}
-.chip.active,.chip:hover{background:#39265f;border-color:#8660cf;color:white}
-.game-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
-.game-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:.2s;min-width:0}
-.game-card:hover{transform:translateY(-5px);border-color:#7654b9;box-shadow:0 12px 35px #0005}
-.cover{height:145px;background:linear-gradient(135deg,#25204a,#122d50);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.cover img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.cover-fallback{font-size:42px;text-align:center;padding:12px;color:#ddd}
-.cover-fallback small{display:block;font-size:10px;letter-spacing:2px;margin-top:8px;color:#c5b7ff}
-.card-body{padding:14px}
-.card-title{font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:7px}
-.meta{color:var(--muted);font-size:11px}
-.card-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:6px}
-.details{background:#282044;border:1px solid #4e3a79;color:#e5d8ff;border-radius:8px;padding:8px 11px;font-size:11px}
-.favorite{background:transparent;border:1px solid var(--line);color:#c8c3d8;border-radius:8px;padding:7px 10px;font-size:17px}
-.favorite.saved{color:#ff75b5;border-color:#8e416c}
-.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);background:var(--panel);border-radius:15px}
-.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.news{padding:20px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
+.chip{background:var(--panel);border:1px solid var(--line);color:#c5c1d8;padding:8px 14px;border-radius:30px;font-size:12px}
+.chip.active{background:#39275e;border-color:#9064df;color:white}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.game{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.game:hover{transform:translateY(-4px);border-color:#7656bd}
+.cover{height:145px;background:linear-gradient(135deg,#33204f,#123050);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.cover img{position:absolute;width:100%;height:100%;object-fit:cover}
+.fallback{text-align:center;font-size:42px}.fallback small{display:block;font-size:9px;letter-spacing:2px;color:#d1c1ff;margin-top:7px}
+.game-body{padding:13px}.game-name{font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:7px}
+.meta{font-size:11px;color:var(--muted)}
+.game-actions{display:flex;justify-content:space-between;gap:7px;margin-top:13px}
+.details,.heart{border:1px solid #4d3b70;background:#292044;color:#e5d8ff;border-radius:8px;padding:8px 10px;font-size:11px}
+.heart{font-size:17px;background:transparent;border-color:var(--line);padding:5px 10px}.heart.saved{color:#ff78bd}
+.empty{grid-column:1/-1;text-align:center;padding:45px;background:var(--panel);border-radius:15px;color:var(--muted)}
+.panel{padding:25px;border:1px solid var(--line);border-radius:17px;background:var(--panel)}
+.premium-panel{background:linear-gradient(120deg,#25183c,#141b35);border-color:#644b91}
+.premium-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.badge{background:#382557;border:1px solid #7555a8;color:#decaff;border-radius:30px;padding:7px 12px;font-size:11px}
+.premium-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.perk{background:#ffffff08;border:1px solid #ffffff13;border-radius:12px;padding:15px;font-size:13px}
+.perk strong{display:block;margin-bottom:6px}.perk span{font-size:12px;color:#bcb7d0}
+.status{margin-top:16px;padding:13px;border-radius:10px;background:#ffffff0a;color:#c9c4dc;font-size:13px}
+.status.active{background:#173c31;color:#a8f4cd;border:1px solid #2d7659}
+.list-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.list-row input{flex:1;min-width:150px}
+.small-button{background:#2b2245;border:1px solid #59447e;color:#eee0ff;border-radius:9px;padding:10px 13px}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.news{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
 .news-icon{font-size:27px}.news h3{font-size:16px}.news p{font-size:13px;color:var(--muted);line-height:1.6}
-.premium{padding:35px;border:1px solid #59418a;border-radius:20px;background:linear-gradient(120deg,#211738,#121b34);display:flex;align-items:center;justify-content:space-between;gap:20px}
-.premium h2{margin:0 0 10px}.premium p{color:#c4bfd7;font-size:13px;line-height:1.6;max-width:600px}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:30px 5%;text-align:center;color:var(--muted);font-size:12px;line-height:1.8}
-.modal-bg{position:fixed;inset:0;background:#000b;z-index:30;display:none;align-items:center;justify-content:center;padding:20px}
-.modal{background:#151526;border:1px solid #51416f;border-radius:18px;max-width:600px;width:100%;overflow:hidden;max-height:90vh;overflow-y:auto}
-.modal-cover{height:220px;background:linear-gradient(120deg,#30204f,#123050);position:relative}
-.modal-cover img{width:100%;height:100%;object-fit:cover}
-.modal-content{padding:25px}.modal-content h2{margin:0 0 10px}.modal-content p{color:#c1bfd0;line-height:1.7;font-size:14px}
-.close{float:right;background:#ffffff12;border:1px solid #ffffff30;color:white;border-radius:8px;padding:7px 12px}
-@media(max-width:950px){.game-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:650px){header{padding:0 4%;height:65px}nav{display:none}.hero-content{padding:30px}.hero{min-height:390px}.featured-grid,.news-grid{grid-template-columns:1fr}.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cover{height:115px}.premium{display:block}.stats{gap:17px}}
-@media(max-width:380px){.game-grid{grid-template-columns:1fr}.cover{height:160px}}
+.modal-bg{display:none;position:fixed;inset:0;background:#000c;z-index:30;align-items:center;justify-content:center;padding:18px}
+.modal{background:#171628;border:1px solid #554273;border-radius:17px;max-width:580px;width:100%;overflow:hidden;max-height:90vh;overflow-y:auto}
+.modal-cover{height:210px;background:linear-gradient(120deg,#34234d,#152e4c);position:relative;display:flex;align-items:center;justify-content:center;font-size:45px}
+.modal-cover img{position:absolute;width:100%;height:100%;object-fit:cover}
+.modal-content{padding:22px}.modal-content p{color:#c3bfd3;line-height:1.7;font-size:14px}
+.close{float:right;background:#ffffff12;border:1px solid #ffffff30;color:white;padding:7px 12px;border-radius:8px}
+.list-item{padding:11px;background:#ffffff08;border:1px solid var(--line);border-radius:9px;margin-top:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){header{padding:0 4%}nav{display:none}.hero-content{padding:27px}.hero{min-height:400px}.feature-grid,.news-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cover{height:115px}.premium-grid{grid-template-columns:1fr}.premium-top{align-items:flex-start;flex-direction:column}.stats{gap:16px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.cover{height:160px}}
 </style>
 </head>
 <body>
 <header>
  <div class="logo">GAMING <span>HUB</span></div>
- <nav><a href="#home">Domů</a><a href="#games">Hry</a><a href="#news">Novinky</a><a href="#premium">Premium</a></nav>
- <div class="header-right"><span class="pill">🎮 Herní svět</span></div>
+ <nav><a href="#home">Domů</a><a href="#games">Hry</a><a href="#premium">Premium</a><a href="#lists">Moje seznamy</a></nav>
+ <span class="badge" id="headerPremium">🎮 Herní svět</span>
 </header>
-
 <main>
 <section class="hero" id="home">
  <div class="hero-content">
-  <div class="eyebrow">Tvůj svět. Tvoje hry.</div>
-  <h1>Objev svou<br>další oblíbenou hru.</h1>
-  <p>Prozkoumávej herní svět, objevuj nové tituly a najdi hry, které stojí za vyzkoušení. Všechno přehledně na jednom místě.</p>
-  <div class="hero-actions">
+  <div class="eyebrow">Vítej ve světě GAMING HUB</div>
+  <h1>Najdi svou<br>další oblíbenou hru.</h1>
+  <p>Objevuj hry, prozkoumávej žánry, ukládej si favority a vytvoř si vlastní herní seznam. Všechno na jednom místě.</p>
+  <div class="actions">
    <button class="primary" onclick="document.querySelector('#games').scrollIntoView({behavior:'smooth'})">Prozkoumat hry →</button>
-   <button class="secondary" onclick="showFavorites()">♥ Moje oblíbené</button>
+   <button class="secondary" onclick="showFavorites()">♥ Oblíbené hry</button>
   </div>
-  <div class="stats">
-   <div><strong id="gameCount">0+</strong>Her v katalogu</div>
-   <div><strong>10+</strong>Žánrů</div>
-   <div><strong>24/7</strong>Herní inspirace</div>
-  </div>
+  <div class="stats"><div><strong id="gameCount">0</strong>Her v katalogu</div><div><strong>10+</strong>Žánrů</div><div><strong>2.0</strong>Nová verze</div></div>
  </div>
 </section>
-
 <section class="section">
- <div class="section-head"><div><h2>✨ Vybrané hry</h2><div class="sub">Hry, které stojí za pozornost</div></div></div>
- <div class="featured-grid">
-  <div class="feature-card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg" onerror="this.style.display='none'"><div><div class="eyebrow">Dobrodružství</div><h3>Red Dead Redemption 2</h3><p>Prozkoumej rozsáhlý otevřený svět.</p></div></div>
-  <div class="feature-card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" onerror="this.style.display='none'"><div><div class="eyebrow">Fantasy RPG</div><h3>Elden Ring</h3><p>Vydej se na náročnou fantasy výpravu.</p></div></div>
+ <div class="head"><div><h2>✨ Vybrané hry</h2><div class="sub">Inspirace pro tvoje další hraní</div></div></div>
+ <div class="feature-grid">
+  <div class="feature"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg" onerror="this.style.display='none'"><div><div class="eyebrow">Dobrodružství</div><h3>Red Dead Redemption 2</h3><p>Velký otevřený svět a příběhové dobrodružství.</p></div></div>
+  <div class="feature"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" onerror="this.style.display='none'"><div><div class="eyebrow">Fantasy RPG</div><h3>Elden Ring</h3><p>Vydej se na fantasy výpravu.</p></div></div>
  </div>
 </section>
-
 <section class="section" id="games">
- <div class="section-head"><div><h2>🎮 Herní katalog</h2><div class="sub">Najdi hru podle názvu nebo žánru</div></div><div class="sub" id="resultCount"></div></div>
+ <div class="head"><div><h2>🎮 Herní katalog</h2><div class="sub">Hledej hry podle názvu, žánru a platformy</div></div><div class="sub" id="resultCount"></div></div>
  <div class="toolbar">
   <input class="search" id="search" placeholder="🔍 Hledat hru..." oninput="renderGames()">
-  <select class="filter" id="platform" onchange="renderGames()">
-   <option value="all">Všechny platformy</option><option>PC</option><option>PlayStation</option><option>Xbox</option><option>Nintendo</option><option>Mobil</option>
-  </select>
-  <select class="filter" id="sort" onchange="renderGames()">
-   <option value="popular">Doporučené</option><option value="az">Název A–Z</option><option value="new">Nejnovější rok</option>
-  </select>
+  <select id="platform" onchange="renderGames()"><option value="all">Všechny platformy</option><option>PC</option><option>PlayStation</option><option>Xbox</option><option>Nintendo</option><option>Mobil</option></select>
+  <select id="sort" onchange="renderGames()"><option value="recommended">Doporučené</option><option value="az">Název A–Z</option><option value="new">Nejnovější rok</option></select>
  </div>
  <div class="chips" id="chips"></div>
- <div class="game-grid" id="gameGrid"></div>
+ <div class="grid" id="gameGrid"></div>
 </section>
-
-<section class="section" id="news">
- <div class="section-head"><div><h2>📰 Herní centrum</h2><div class="sub">Co můžeš na GAMING HUB najít</div></div></div>
- <div class="news-grid">
-  <article class="news"><div class="news-icon">🚀</div><h3>Objevuj nové hry</h3><p>Procházej různé žánry a najdi hry, které by tě mohly bavit.</p></article>
-  <article class="news"><div class="news-icon">⭐</div><h3>Vytvoř si seznam</h3><p>Ukládej si oblíbené hry a měj je vždy po ruce v tomto prohlížeči.</p></article>
-  <article class="news"><div class="news-icon">🔎</div><h3>Najdi přesně to, co hledáš</h3><p>Vyhledávej hry podle názvu, žánru nebo platformy.</p></article>
+<section class="section" id="premium">
+ <div class="panel premium-panel">
+  <div class="premium-top"><div><div class="eyebrow">GAMING HUB PREMIUM</div><h2 style="margin-top:10px">Odemkni další možnosti. ✨</h2><div class="sub">Vyzkoušej prémiové funkce zdarma v ukázkovém režimu.</div></div><span class="badge">PREMIUM DEMO</span></div>
+  <div class="premium-grid">
+   <div class="perk">📚 <strong>Vlastní herní seznamy</strong><span>Ukládej hry do vlastních kolekcí.</span></div>
+   <div class="perk">🔎 <strong>Pokročilé vyhledávání</strong><span>Filtruj katalog podle více možností.</span></div>
+   <div class="perk">⭐ <strong>Osobní doporučení</strong><span>Vybírej hry podle oblíbených žánrů.</span></div>
+   <div class="perk">🎨 <strong>Prémiové vzhledy</strong><span>Další barevná témata webu.</span></div>
+   <div class="perk">📊 <strong>Porovnání her</strong><span>Porovnávej informace o hrách.</span></div>
+   <div class="perk">🔔 <strong>Herní novinky</strong><span>Přehled připravovaných funkcí a novinek.</span></div>
+  </div>
+  <div class="actions"><button class="primary" id="premiumButton" onclick="togglePremium()">Aktivovat Premium DEMO zdarma</button><button class="secondary" onclick="resetPremium()">Vypnout Premium</button></div>
+  <div class="status" id="premiumStatus">Premium není aktivní. Můžeš si ho vyzkoušet zdarma.</div>
+  <p class="sub" style="margin-top:14px">Toto je pouze testovací režim. Aktivace nic nestojí a neprobíhá žádná platba. Skutečné předplatné zatím není dostupné.</p>
  </div>
 </section>
-
-<section class="section" id="premium">
- <div class="premium">
-  <div><div class="eyebrow">GAMING HUB PREMIUM</div><h2>Ještě lepší herní zážitek.</h2><p>Prémiové funkce připravujeme. Až budou hotové, nabídnou další možnosti pro herní fanoušky. Zatím zde nejsou aktivní žádné platby ani předplatné.</p></div>
-  <span class="pill">Brzy připravujeme ✨</span>
+<section class="section" id="lists">
+ <div class="head"><div><h2>📚 Moje herní seznamy</h2><div class="sub">Vytvoř si vlastní kolekci oblíbených her – funkce Premium DEMO.</div></div></div>
+ <div class="panel">
+  <div id="listLocked" class="sub">Pro vyzkoušení vlastních seznamů nejdřív aktivuj Premium DEMO výše.</div>
+  <div id="listArea" hidden>
+   <div class="list-row"><input class="search" id="listName" placeholder="Název seznamu, např. Hry na víkend"><button class="primary" onclick="createList()">+ Vytvořit seznam</button></div>
+   <div id="myLists"></div>
+  </div>
+ </div>
+</section>
+<section class="section">
+ <div class="head"><div><h2>📰 Herní centrum</h2><div class="sub">Nápady na další hraní</div></div></div>
+ <div class="news-grid">
+  <article class="news"><div class="news-icon">🚀</div><h3>Objevuj nové hry</h3><p>Procházej různé žánry a najdi něco, co tě bude bavit.</p></article>
+  <article class="news"><div class="news-icon">⭐</div><h3>Ukládej si favority</h3><p>Oblíbené hry zůstanou uložené v tomto prohlížeči.</p></article>
+  <article class="news"><div class="news-icon">🎨</div><h3>Vyzkoušej Premium</h3><p>Prozkoumej ukázkové prémiové funkce bez placení.</p></article>
  </div>
 </section>
 </main>
-
-<footer>
- <div class="logo">GAMING <span>HUB</span></div>
- Herní katalog vytvořený pro hráče.<br>
- GAMING HUB není oficiálně spojený s uvedenými herními společnostmi. Obrázky her mohou patřit jejich příslušným vlastníkům.
-</footer>
-
+<footer><div class="logo">GAMING <span>HUB</span></div>Herní katalog vytvořený pro hráče.<br>Obrázky a názvy her mohou patřit jejich příslušným vlastníkům. GAMING HUB není oficiálně spojený s herními vydavateli.</footer>
 <div class="modal-bg" id="modal" onclick="if(event.target===this)closeModal()">
- <div class="modal">
-  <div class="modal-cover" id="modalCover"></div>
-  <div class="modal-content">
-   <button class="close" onclick="closeModal()">Zavřít ✕</button>
-   <div class="eyebrow" id="modalGenre"></div>
-   <h2 id="modalTitle"></h2>
-   <div class="sub" id="modalMeta"></div>
-   <p id="modalDescription"></p>
-   <button class="primary" id="modalFavorite">♥ Přidat do oblíbených</button>
-  </div>
- </div>
+ <div class="modal"><div class="modal-cover" id="modalCover"></div><div class="modal-content">
+ <button class="close" onclick="closeModal()">Zavřít ✕</button><div class="eyebrow" id="modalGenre"></div><h2 id="modalTitle"></h2><div class="sub" id="modalMeta"></div><p id="modalDescription"></p><button class="primary" id="modalFavorite"></button>
+ </div></div>
 </div>
-
 <script>
-const rawGames = [
+const rawGames=[
 ["Grand Theft Auto V","Akce","🚗",271590,2013,"PC, PlayStation, Xbox"],
 ["Minecraft","Sandbox","🧱",null,2011,"PC, PlayStation, Xbox, Nintendo, Mobil"],
-["Fortnite","Battle Royale","🔫",null,2017,"PC, PlayStation, Xbox, Nintendo, Mobil"],
+["Fortnite","Battle Royale","🎯",null,2017,"PC, PlayStation, Xbox, Nintendo, Mobil"],
 ["Roblox","Sandbox","🎮",null,2006,"PC, PlayStation, Xbox, Mobil"],
 ["Forza Horizon 5","Závody","🏎️",1551360,2021,"PC, Xbox"],
 ["Rocket League","Sport","⚽",252950,2015,"PC, PlayStation, Xbox"],
@@ -278,7 +277,7 @@ const rawGames = [
 ["Unravel Two","Dobrodružství","🧶",1225570,2018,"PC, PlayStation, Xbox, Nintendo"],
 ["Little Nightmares","Horor","🌑",424840,2017,"PC, PlayStation, Xbox, Nintendo"],
 ["Little Nightmares II","Horor","📺",860510,2021,"PC, PlayStation, Xbox, Nintendo"],
-["Inside","Logická","👁️",304430,2016,"PC, PlayStation, Xbox, Nintendo, Mobil"],
+["Inside","Logická","👁️",304430,2016,"PC, PlayStation, Xbox, Nintendo"],
 ["Limbo","Logická","⚫",48000,2010,"PC, PlayStation, Xbox, Nintendo, Mobil"],
 ["Firewatch","Dobrodružství","🌲",383870,2016,"PC, PlayStation, Xbox, Nintendo"],
 ["The Stanley Parable: Ultra Deluxe","Dobrodružství","🚪",1703340,2022,"PC, PlayStation, Xbox, Nintendo"],
@@ -338,100 +337,80 @@ const rawGames = [
 ["World of Goo","Logická","🟠",22000,2008,"PC, Nintendo, Mobil"],
 ["Human Resource Machine","Logická","💻",375820,2015,"PC, Nintendo, Mobil"]
 ];
-
-const games = rawGames.map((g,i)=>({id:i,name:g[0],genre:g[1],icon:g[2],steam:g[3],year:g[4],platforms:g[5]}));
-let activeGenre="Všechny";
-let favorites=JSON.parse(localStorage.getItem("gh_favorites")||"[]");
-let favoritesOnly=false;
-let currentGame=null;
+const games=rawGames.map((g,i)=>({id:i,name:g[0],genre:g[1],icon:g[2],steam:g[3],year:g[4],platforms:g[5]}));
+let genre="Všechny",favorites=JSON.parse(localStorage.getItem("gh_favorites")||"[]"),favoritesOnly=false,currentGame=null;
+let premium=localStorage.getItem("gh_premium_demo")==="yes";
+let lists=JSON.parse(localStorage.getItem("gh_lists")||"[]");
 const genres=["Všechny",...new Set(games.map(g=>g.genre))];
 document.getElementById("gameCount").textContent=games.length+"+";
-
-function makeCover(game,container){
- const fallback=document.createElement("div");
- fallback.className="cover-fallback";
- fallback.innerHTML=game.icon+"<small>GAMING HUB</small>";
- container.appendChild(fallback);
- if(game.steam){
-  const img=document.createElement("img");
-  img.alt=game.name;
-  img.loading="lazy";
-  img.src=`https://cdn.akamai.steamstatic.com/steam/apps/${game.steam}/header.jpg`;
-  img.onerror=()=>img.remove();
-  img.onload=()=>fallback.remove();
-  container.appendChild(img);
- }
+function makeCover(game,el){
+ const fallback=document.createElement("div");fallback.className="fallback";fallback.innerHTML=game.icon+"<small>GAMING HUB</small>";el.appendChild(fallback);
+ if(game.steam){const img=document.createElement("img");img.alt=game.name;img.loading="lazy";img.src="https://cdn.akamai.steamstatic.com/steam/apps/"+game.steam+"/header.jpg";img.onerror=()=>img.remove();img.onload=()=>fallback.remove();el.appendChild(img)}
 }
-function createChips(){
- const box=document.getElementById("chips");
- box.innerHTML="";
- genres.forEach(genre=>{
-  const b=document.createElement("button");
-  b.className="chip"+(activeGenre===genre?" active":"");
-  b.textContent=genre;
-  b.onclick=()=>{activeGenre=genre;createChips();renderGames()};
-  box.appendChild(b);
- });
+function drawChips(){
+ const box=document.getElementById("chips");box.innerHTML="";
+ genres.forEach(g=>{const b=document.createElement("button");b.className="chip"+(genre===g?" active":"");b.textContent=g;b.onclick=()=>{genre=g;favoritesOnly=false;drawChips();renderGames()};box.appendChild(b)});
 }
 function renderGames(){
- const search=document.getElementById("search").value.toLowerCase().trim();
- const platform=document.getElementById("platform").value;
- const sort=document.getElementById("sort").value;
- let list=games.filter(g=>
-  g.name.toLowerCase().includes(search)&&
-  (activeGenre==="Všechny"||g.genre===activeGenre)&&
-  (platform==="all"||g.platforms.includes(platform))&&
-  (!favoritesOnly||favorites.includes(g.id))
- );
- if(sort==="az")list.sort((a,b)=>a.name.localeCompare(b.name));
- if(sort==="new")list.sort((a,b)=>b.year-a.year);
- document.getElementById("resultCount").textContent=list.length+" her";
- const grid=document.getElementById("gameGrid");
- grid.innerHTML="";
- if(!list.length){grid.innerHTML='<div class="empty">Žádné hry jsme nenašli. Zkus jiné hledání nebo filtr.</div>';return}
- list.forEach(game=>{
-  const card=document.createElement("article");
-  card.className="game-card";
-  const cover=document.createElement("div");cover.className="cover";
-  makeCover(game,cover);
-  const body=document.createElement("div");body.className="card-body";
-  const title=document.createElement("div");title.className="card-title";title.textContent=game.name;
-  const meta=document.createElement("div");meta.className="meta";meta.textContent=game.genre+" · "+game.year;
-  const bottom=document.createElement("div");bottom.className="card-bottom";
-  const detail=document.createElement("button");detail.className="details";detail.textContent="Více informací";detail.onclick=()=>openDetail(game);
-  const fav=document.createElement("button");fav.className="favorite"+(favorites.includes(game.id)?" saved":"");fav.textContent=favorites.includes(game.id)?"♥":"♡";fav.title="Přidat do oblíbených";fav.onclick=()=>toggleFavorite(game.id);
-  bottom.append(detail,fav);body.append(title,meta,bottom);card.append(cover,body);grid.appendChild(card);
+ const q=document.getElementById("search").value.toLowerCase().trim(),p=document.getElementById("platform").value,s=document.getElementById("sort").value;
+ let arr=games.filter(g=>g.name.toLowerCase().includes(q)&&(genre==="Všechny"||g.genre===genre)&&(p==="all"||g.platforms.includes(p))&&(!favoritesOnly||favorites.includes(g.id)));
+ if(s==="az")arr.sort((a,b)=>a.name.localeCompare(b.name));if(s==="new")arr.sort((a,b)=>b.year-a.year);
+ document.getElementById("resultCount").textContent=arr.length+" her";
+ const grid=document.getElementById("gameGrid");grid.innerHTML="";
+ if(!arr.length){grid.innerHTML='<div class="empty">Nic jsme nenašli. Zkus jiné hledání nebo filtr.</div>';return}
+ arr.forEach(g=>{
+  const card=document.createElement("article");card.className="game";
+  const cover=document.createElement("div");cover.className="cover";makeCover(g,cover);
+  const body=document.createElement("div");body.className="game-body";
+  const name=document.createElement("div");name.className="game-name";name.textContent=g.name;
+  const meta=document.createElement("div");meta.className="meta";meta.textContent=g.genre+" · "+g.year;
+  const actions=document.createElement("div");actions.className="game-actions";
+  const d=document.createElement("button");d.className="details";d.textContent="Více informací";d.onclick=()=>openDetail(g);
+  const f=document.createElement("button");f.className="heart"+(favorites.includes(g.id)?" saved":"");f.textContent=favorites.includes(g.id)?"♥":"♡";f.onclick=()=>toggleFavorite(g.id);
+  actions.append(d,f);body.append(name,meta,actions);card.append(cover,body);grid.appendChild(card);
  });
 }
-function toggleFavorite(id){
- favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];
- localStorage.setItem("gh_favorites",JSON.stringify(favorites));
- renderGames();
- if(currentGame&&currentGame.id===id)updateModalFavorite();
-}
-function showFavorites(){
- favoritesOnly=true;activeGenre="Všechny";document.getElementById("search").value="";document.getElementById("platform").value="all";createChips();renderGames();document.querySelector("#games").scrollIntoView({behavior:"smooth"});
-}
-function openDetail(game){
- currentGame=game;
- const cover=document.getElementById("modalCover");cover.innerHTML="";
- makeCover(game,cover);
- document.getElementById("modalTitle").textContent=game.name;
- document.getElementById("modalGenre").textContent=game.genre;
- document.getElementById("modalMeta").textContent="Rok vydání: "+game.year+" · Platformy: "+game.platforms;
- document.getElementById("modalDescription").textContent=game.name+" patří do žánru "+game.genre+". Prohlédni si dostupné informace o hře a zjisti, jestli je právě pro tebe.";
- updateModalFavorite();
- document.getElementById("modal").style.display="flex";
-}
-function updateModalFavorite(){
- const b=document.getElementById("modalFavorite");
- if(!currentGame)return;
- b.textContent=favorites.includes(currentGame.id)?"♥ Odebrat z oblíbených":"♡ Přidat do oblíbených";
- b.onclick=()=>toggleFavorite(currentGame.id);
-}
+function toggleFavorite(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];localStorage.setItem("gh_favorites",JSON.stringify(favorites));renderGames();if(currentGame&&currentGame.id===id)updateModalFavorite()}
+function showFavorites(){favoritesOnly=true;genre="Všechny";document.getElementById("search").value="";document.getElementById("platform").value="all";drawChips();renderGames();document.querySelector("#games").scrollIntoView({behavior:"smooth"})}
+function openDetail(g){currentGame=g;const c=document.getElementById("modalCover");c.innerHTML="";makeCover(g,c);document.getElementById("modalTitle").textContent=g.name;document.getElementById("modalGenre").textContent=g.genre;document.getElementById("modalMeta").textContent="Rok: "+g.year+" · Platformy: "+g.platforms;document.getElementById("modalDescription").textContent=g.name+" je hra žánru "+g.genre+". Zjisti více o hře a platformách, na kterých je dostupná.";updateModalFavorite();document.getElementById("modal").style.display="flex"}
+function updateModalFavorite(){const b=document.getElementById("modalFavorite");b.textContent=favorites.includes(currentGame.id)?"♥ Odebrat z oblíbených":"♡ Přidat do oblíbených";b.onclick=()=>toggleFavorite(currentGame.id)}
 function closeModal(){document.getElementById("modal").style.display="none";currentGame=null}
-createChips();
-renderGames();
+function updatePremium(){
+ document.getElementById("headerPremium").textContent=premium?"✨ PREMIUM DEMO":"🎮 Herní svět";
+ document.getElementById("premiumButton").textContent=premium?"Premium DEMO je aktivní ✓":"Aktivovat Premium DEMO zdarma";
+ document.getElementById("premiumStatus").textContent=premium?"✓ Premium DEMO je aktivní! Můžeš vyzkoušet vlastní seznamy her.":"Premium není aktivní. Můžeš si ho vyzkoušet zdarma.";
+ document.getElementById("premiumStatus").className="status"+(premium?" active":"");
+ document.getElementById("listLocked").hidden=premium;
+ document.getElementById("listArea").hidden=!premium;
+ renderLists();
+}
+function togglePremium(){premium=!premium;localStorage.setItem("gh_premium_demo",premium?"yes":"no");updatePremium()}
+function resetPremium(){premium=false;localStorage.removeItem("gh_premium_demo");updatePremium()}
+function createList(){
+ const input=document.getElementById("listName"),name=input.value.trim();if(!name){alert("Nejdřív napiš název seznamu.");return}
+ lists.push({name,items:[]});input.value="";saveLists();
+}
+function saveLists(){localStorage.setItem("gh_lists",JSON.stringify(lists));renderLists()}
+function renderLists(){
+ const area=document.getElementById("myLists");if(!area)return;area.innerHTML="";
+ if(!lists.length){area.innerHTML='<p class="sub">Zatím nemáš žádné seznamy. Vytvoř si první!</p>';return}
+ lists.forEach((list,index)=>{
+  const box=document.createElement("div");box.className="list-item";
+  const left=document.createElement("span");left.textContent="📁 "+list.name+" · "+list.items.length+" her";
+  const right=document.createElement("span");
+  const add=document.createElement("button");add.className="small-button";add.textContent="Přidat hru";add.onclick=()=>addGameToList(index);
+  const remove=document.createElement("button");remove.className="small-button";remove.textContent="Smazat";remove.onclick=()=>{lists.splice(index,1);saveLists()};
+  right.append(add,remove);box.append(left,right);area.appendChild(box);
+  if(list.items.length){const names=document.createElement("div");names.className="sub";names.style.padding="8px 12px";names.textContent=list.items.map(id=>games.find(g=>g.id===id)?.name).filter(Boolean).join(" • ");area.appendChild(names)}
+ });
+}
+function addGameToList(index){
+ const name=prompt("Napiš přesný název hry z katalogu:");if(!name)return;
+ const game=games.find(g=>g.name.toLowerCase()===name.trim().toLowerCase());
+ if(!game){alert("Tuhle hru v katalogu nemůžu najít. Zkontroluj její název.");return}
+ if(!lists[index].items.includes(game.id)){lists[index].items.push(game.id);saveLists()}else alert("Tato hra už v seznamu je.");
+}
+drawChips();renderGames();updatePremium();
 </script>
 </body>
 </html>
